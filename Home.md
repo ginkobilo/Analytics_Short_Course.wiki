@@ -33,14 +33,18 @@ Knowledge and knowhow about data analysis process with open-source and user-frie
 ## data pipeline > collect > clean > analyze > communicate
 ## Business questions: understand the client
 ## Machine learning
+## visualization
 
 # Content
 
 - data science introduction
 - biases in the analytic process
 - data revolution in MR industry
-
+- collect data from the web
 - introduction to visual storytelling
+- create an app with iftt?
+- introduction to R
+
 ##[1] Lectures
 ##[2] Group workshop
 ##[4] Directed tasks
