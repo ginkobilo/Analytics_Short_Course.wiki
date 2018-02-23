@@ -26,3 +26,8 @@ Knowledge and knowhow about data analysis process with open-source and user-frie
 - Refine your results, refine your story: Justify your decisions, check your data analysis process
 - Introduction to errors detection, misinterpretation, and cognitive biases during data analysis
 - Present, communicate, empower your audience
+
+# Content
+[1] Lectures
+[2] Group workshop
+[3] Hands-on Training
