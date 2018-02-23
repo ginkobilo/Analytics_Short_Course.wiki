@@ -32,7 +32,8 @@ Knowledge and knowhow about data analysis process with open-source and user-frie
 ## Natural language processing
 ## data pipeline > collect > clean > analyze > communicate
 ## Business questions: understand the client
- 
+## Machine learning
+
 # Content
 
 - data science introduction
