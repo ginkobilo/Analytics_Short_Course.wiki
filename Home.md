@@ -27,7 +27,25 @@ Knowledge and knowhow about data analysis process with open-source and user-frie
 - Introduction to errors detection, misinterpretation, and cognitive biases during data analysis
 - Present, communicate, empower your audience
 
+# Topics
+## Social Network Analysis
+## Natural language processing
+## data pipeline > collect > clean > analyze > communicate
+## Business questions: understand the client
+ 
 # Content
-[1] Lectures
-[2] Group workshop
-[3] Hands-on Training
+
+- data science introduction
+- biases in the analytic process
+- data revolution in MR industry
+
+- introduction to visual storytelling
+##[1] Lectures
+##[2] Group workshop
+##[4] Directed tasks
+##[3] Hands-on Training
+- Web scrapping with chrome addon and portals
+- clean your data: open refine
+
+
+
